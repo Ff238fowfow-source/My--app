@@ -1,0 +1,6 @@
+{
+  "name": "نسق لي | Nasaq Li",
+  "description": "مساعد أزياء ذكي بالذكاء الاصطناعي لتنسيق الملابس الموجودة في خزانتك حسب المناسبة والطقس والألوان.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
